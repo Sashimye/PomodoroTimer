@@ -1,0 +1,73 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+*{
+    font-family: 'Roboto Mono', monospace;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background: #9AA0DD;
+    background: radial-gradient(circle, rgba(154, 160, 221, 1) 30%, rgba(240, 241, 251, 1) 100%);
+}
+
+.title {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    color: #8086d0;
+}
+
+.container {
+    color: #5d63b9;
+}
+
+.focus {
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.timer-display {
+    font-weight: 500;
+    font-size: 4rem;
+    display: flex;
+    gap: 0.2rem;
+    font-size: 15rem;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.start-stop-btn {
+    background-color: #47a34a;
+}
+
+.reset-btn {
+    background-color: #e02113;
+}
+
+.settings-btn {
+    background-color: #ec8c00;
+}
+
+.controls button {
+    font-size: 2rem;
+    border: none;
+    border-radius: 50px;
+    padding: 15px 40px;
+    color: whitesmoke;
+    /* background-color: #5d63b9; */
+}
