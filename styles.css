@@ -1,7 +1,3 @@
-body {
-    font-family: 'Inter', sans-serif;
-}
-
 *{
     font-family: 'Roboto Mono', monospace;
     padding: 0;
@@ -10,13 +6,15 @@ body {
 }
 
 body {
+    font-family: 'Inter', sans-serif;
     display: flex;
     flex-direction: column;
     height: 100vh;
     justify-content: center;
     align-items: center;
-    background: #9AA0DD;
-    background: radial-gradient(circle, rgba(154, 160, 221, 1) 30%, rgba(240, 241, 251, 1) 100%);
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)), 
+                url('images/background_image.png') center/cover no-repeat fixed;
+    color: #e2e8f0; /* light text for dark bg */
 }
 
 .title {
@@ -24,6 +22,8 @@ body {
     top: 2rem;
     left: 2rem;
     color: #8086d0;
+    text-shadow: 0 2px 10px #8086d0;  /* Subtle depth */
+
 }
 
 .container {
@@ -31,9 +31,12 @@ body {
 }
 
 .focus {
-    font-size: 30px;
     display: flex;
     justify-content: center;
+    font-size: 1.5rem;
+    letter-spacing: 0.05em;
+    color: #E2E8F0;           /* Soft off-white - most readable */
+    text-shadow: 0 2px 10px rgba(230, 214, 214, 0.5);  /* Subtle depth */
 }
 
 .timer-display {
@@ -52,15 +55,21 @@ body {
 }
 
 .start-stop-btn {
-    background-color: #47a34a;
+    /* Emerald */
+    background: linear-gradient(135deg, #10B981, #059669);
+    box-shadow: 0 8px 25px rgba(16, 185, 129, 0.4);
 }
 
 .reset-btn {
-    background-color: #e02113;
+    /* Amber */
+    background: linear-gradient(135deg, #F59E0B, #D97706);
+    box-shadow: 0 8px 25px rgba(245, 158, 11, 0.4);
 }
 
 .settings-btn {
-    background-color: #ec8c00;
+    /* Purple */
+    background: linear-gradient(135deg, #8B5CF6, #7C3AED);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.4);
 }
 
 .controls button {
