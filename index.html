@@ -7,17 +7,36 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://kit.fontawesome.com/d71298a379.js" crossorigin="anonymous"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
-<body>
-    <main>
-        <h1 class="title">Pomodoro Timer</h1>
-        <div class="clock-display">
-            
+<body class="focus-mode">
+    <nav class="navbar">
+        <h1 class="left">Pomodoro Timer</h1>
+
+        <div class="center">
+            <button id="studies">Focus</button>
+            <button id="breaks">Break</button>
         </div>
+
+        <div class="right">
+            <!-- Settings wrapper -->
+            <div class="menu-wrapper">
+                <button class="menu-btn" id="menu"><i class="fa-solid fa-bars"></i></button>
+
+                <div class="menu-panel">
+                    <button id="time-btn">Time</button>
+                    <button id="alarm-btn">Alarm</button>
+                    <button id="background-btn">Background</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main> 
         <div class="container">
             <div class="focus">
-                <h2>Time To Focus</h2>
+                <h2 id="current-mode">Time To Focus</h2>
             </div>
 
             <div class="timer-display">
@@ -27,10 +46,15 @@
             <div class="controls">
                 <button class="start-stop-btn" id="start-stop">Start</button>
                 <button class="reset-btn" id="reset">Reset</button>
-                <button class="settings-btn" id="settings">Settings</button>
+
+
+
             </div>
         </div>
     </main>
+    <footer>
+        <a href="https://github.com/sashimye"><i class="fa-brands fa-github"></i></a>
+    </footer>
     <script src="app.js"></script>
 </body>
 </html>
